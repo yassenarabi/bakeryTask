@@ -1,0 +1,648 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+
+}
+
+.nav{
+   display: flex;
+   margin-top: 20px;
+   justify-content: space-between;  
+   gap: 50px; 
+   position: fixed;
+   top: 0;
+   left: 130px;
+   width: 85%; 
+   z-index: 1000;
+   
+}
+.start{
+    width: 200px;
+}
+.nav img{
+    width: 100%;
+    filter: brightness(0) invert(1);
+}
+.navv ul{
+    display: flex;
+    gap: 40px;
+    margin-top: 25px;
+}
+.nav ul li{
+    list-style-type: none;
+}
+.nav ul a{
+    text-decoration: none;
+    color: #fff;
+    text-transform: capitalize;
+    transition: all 0.5s;
+    line-height: 30.46px;
+    font-size: 18px;
+    font-family: "Alegreya", serif;
+}
+.nav ul a:hover{
+    color: #B7A278;
+}
+
+.back{
+    background: url(./images/header.jpg), rgba(0, 0, 0, 0.433) ;
+    background-blend-mode: color;
+    background-position-x: center;
+    background-position-y: center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    overflow: auto;
+}
+
+.header{
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.main{
+    text-align: center;
+    color: white;
+    margin-top: 80px;
+}
+.main h1{
+    font-size: 76px;
+    font-weight: 400;
+    padding: 2px 0px;
+    line-height: 92.2px;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+}
+.main h3{
+    font-weight: 400;
+    line-height: 40.92px;
+    padding: 5px 0px;
+    font-size: 24px;
+    font-family: "Alegreya Sans", sans-serif;
+
+}
+.main p{
+    font-weight: 400;
+    padding-top: 5px;
+    line-height: 44.46px;
+    font-size: 21px;
+    font-family: "Alegreya Sans", sans-serif;
+
+}
+.main button{
+    width:150px ;
+    height: 7vh;
+    font-weight: 600;
+    color: white;
+    margin-top: 20px;
+}
+
+.button-1{
+    background-color: rgb(167, 139, 102);
+    border: 0;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s;
+    text-transform: capitalize;
+}
+.button-2{
+    background-color: transparent;
+    border: 1PX solid #FFF; 
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s;
+    text-transform: capitalize;
+
+}
+.button-1:hover{
+    color: black;
+    background-color: #fff;
+}
+
+.button-2:hover{
+    color: black;
+    background-color: #fff;
+}
+
+.record-btn {
+    width: 40px;
+    height: 60px;
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 25px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 8px;
+    backdrop-filter: blur(5px);
+    margin: auto;
+    margin-top: 80px;
+  }
+  
+  .record-btn span {
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    animation: moveUpDown 1.5s infinite ease-in-out;
+  }
+  
+  @keyframes moveUpDown {
+    0% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    50% {
+      transform: translateY(25px);
+      opacity: 0.5;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+
+
+/* section who we are ? */
+
+.who{
+    margin-top: 120px;
+    margin-bottom: 100px;
+    
+}
+.test{
+    float: left;
+    width: 50%;
+    padding-left: 20px;
+
+    
+}
+.test img{
+    width: 100%;
+}
+.tst{
+    float: left;
+    width: 50%;
+    padding-left: 50px;
+}
+.tst h2{
+    margin-top: 50px;
+    font-family: "Alegreya", serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 44.16px;
+
+}
+.tst p{
+    color: #686868;
+    margin-top: 30px;
+    font-size: 18px;
+    font-family: "Alegreya Sans", sans-serif;
+}
+.clr{
+    clear: both;
+}
+
+.mark{
+    display: flex;
+    gap: 10px;
+}
+.ball{
+    margin-top: 22px;
+    width: 40px;
+    height:40px;
+    border: 1px solid #E1D7D7;
+    border-radius: 50%; 
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+.ball i{
+   
+    font-size: 22px;
+    color: #8E7754 ;
+ 
+}
+
+
+
+
+/* section work */
+
+.workk{
+    padding: 100px 0px;
+    background-color: #F8F8F8;
+    
+}
+.work{
+    float: left;
+    width: 45%;
+    margin-left: 30px;
+}
+.work h2{
+    margin-top: 50px;
+    font-family: "Alegreya", serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 44.16px;
+}
+.work p{
+    color: #686868;
+    margin-top: 30px;
+    font-size: 18px;
+    font-family: "Alegreya Sans", sans-serif;
+}
+.imgg{
+    float: left;
+    width: 45%;
+    margin-left: 90px;
+}
+.imgg img{
+    width: 100%;
+}
+
+
+
+/* section Our Baking */
+
+.parent{
+    padding-top:50px ;
+    padding-bottom: 50px;
+}
+
+.center{
+    text-align: center;
+}
+.center h2{
+    padding-bottom: 20px;
+    font-family: "Alegreya", serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 44.16px;
+}
+.center p{
+    color: #686868;
+    padding-bottom: 0PX;
+    font-size: 18px;
+    font-family: "Alegreya Sans", sans-serif;
+}
+
+.child{
+    width: 33.3%;
+    padding-top: 30px;
+    float: left;
+}
+.layer{
+    text-align: center;
+    margin: 20PX;
+}
+.layer img{
+    width: 100%;
+}
+.layer h3{
+    padding-bottom: 20px;
+    font-family: "Alegreya", serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 30.36px;
+    color: #303030;
+}
+.layer p{
+    color: #686868;
+    padding-bottom: 30px;
+    font-size: 17px;
+    font-family: "Alegreya Sans", sans-serif;
+    line-height: 31.62px;
+}
+
+
+/* section Contact information */
+
+.Contact{
+    padding: 70px 0px;
+    background-color:#F8F8F8 ;
+    margin-top: 40px;
+}
+.information{
+    width: 50%;
+    float: left;
+    padding-right: 20px;
+}
+.information h2{
+    padding-bottom: 20px;
+    font-family: "Alegreya", serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 44.16px;
+}
+.information p{
+    color: #686868;
+    padding-bottom: 30px;
+    font-size: 18px;
+    font-family: "Alegreya Sans", sans-serif;
+    line-height: 22.62px;
+}
+
+.map{
+    width: 50%;
+    float: left;
+    padding-left: 20px;
+}
+.markkk{
+    display: flex;
+    gap: 10px;
+    margin-bottom:5px ;
+}
+.markkk p{
+    margin-top: 10px;
+}
+.dress{
+    background-color:  #8E7754;
+    
+    width: 40px;
+    height:40px;
+    border: 1px solid #E1D7D7;
+    border-radius: 50%; 
+    
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+.dress i{
+    color: #fff;
+}
+
+
+
+
+/* section about */
+.last{
+    background-color:#403D38 ;
+    padding: 70px 0px;
+    margin-top: 40px;
+}
+
+
+.about{
+    width: 25%;
+    float: left;
+    padding: 0px 20px;
+}
+.Why{
+    width: 25%;
+    float: left;
+    padding: 0px 20px;
+}
+.open{
+    width: 25%;
+    float: left;
+    padding: 0px 20px;
+}
+.dateils{
+    width: 25%;
+    float: left;
+    padding: 0px 20px;
+}
+
+
+.last h3{
+    color: #fff;
+    padding-bottom: 20px;
+    font-family: "Alegreya", serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 44.16px;
+}
+
+.last p{
+    color: #686868;
+    padding: 5px 0px;
+    font-size: 16px;
+    font-family: "Alegreya Sans", sans-serif;
+    line-height: 22.62px;
+}
+
+.last p a{
+    color: #686868;
+    padding-bottom: 30px;
+    font-size: 16px;
+    font-family: "Alegreya Sans", sans-serif;
+    line-height: 22.62px;
+    text-decoration: none;
+    transition: all 1s;
+}
+.last p a:hover{
+    color: #FFF;
+}
+
+.line{
+    padding: 5px 0px;
+    border-bottom: 0.1px solid #686868 ;
+}
+
+/* section  footer */
+
+.footer{
+    background-color: #353330;
+    padding: 70px 0px;
+}
+
+.foot{
+    text-align: center;
+}
+.foot img{
+    filter: brightness(0) invert(1);
+}
+.foot p{
+    color: #686868;
+    padding: 5px 0px;
+    font-size: 16px;
+    font-family: "Alegreya Sans", sans-serif;
+    line-height: 22.62px;
+}
+
+.box{
+    padding: 20px;
+}
+.circle{
+    
+    margin: auto;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; 
+   
+    text-align: center;
+    display: inline-block;
+    background-color: #484540 ;
+}
+.circle i{
+    margin-top: 15px;
+    font-size: 20px;
+    color: #686868;
+}
+circle a{
+    text-decoration: none;
+}
+
+.fa:hover{
+    background-color: #3B5998; 
+}
+.fa:hover i{
+    color: #fff;
+}
+
+.go:hover{
+    background-color: #DD4B39; 
+}
+.go:hover i{
+    color: #fff;
+}
+
+.ti:hover{
+    background-color: #00ACED; 
+}
+.ti:hover i{
+    color: #fff;
+}
+
+
+
+
+
+   @media (max-width: 991px) {
+
+    .container { width: 93%; }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navv ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+   
+    .main h1 { font-size: 46px; }
+    .main p  { font-size: 16px; }
+
+
+    .test,
+    .tst {
+        float: none;
+        width: 100%;
+        padding: 0;
+    }
+
+    
+    .work,
+    .imgg {
+        float: none;
+        width: 100%;
+        margin: 0;
+    }
+
+    .imgg { margin-top: 20px; }
+
+    
+    .child { width: 50%; }
+
+    .information,
+    .map {
+        float: none;
+        width: 100%;
+        padding: 0;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 300px;
+    }
+
+    .about,
+    .Why,
+    .open,
+    .dateils {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+}
+
+
+
+@media (max-width: 767px) {
+
+    .container { width: 94%; }
+
+    
+    .nav {
+        flex-direction: column;
+        text-align: center;
+        
+        left: 0;
+        
+    }
+    .nav img{
+        display: none;
+    }
+
+    .navv ul {
+      
+        justify-content: center;
+        gap: 30px;
+    }
+    
+    .nav ul a { font-size: 14px; }
+
+
+    .main h1 { font-size: 35px; }
+    .main p  { font-size: 15px; }
+
+  
+    .child { width: 100%; }
+
+  
+    .information,
+    .map {
+        float: none;
+        width: 100%;
+        padding: 0;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    .about,
+    .Why,
+    .open,
+    .dateils {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .main h1 { font-size: 26px; }
+    .main p  { font-size: 13px; }
+
+    .nav ul a { font-size: 13px; }
+
+    .map iframe {
+        height: 200px;
+    }
+}
